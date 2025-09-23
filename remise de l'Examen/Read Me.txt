@@ -1,0 +1,5 @@
+4) Distant GitHub & conflit réel
+https://github.com/AlucardBL00D/EXAMEN-GIT-DOCKER
+
+5) Publication GitHub Pages
+https://alucardbl00d.github.io/EXAMEN-GIT-DOCKER
