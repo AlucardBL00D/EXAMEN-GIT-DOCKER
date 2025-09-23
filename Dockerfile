@@ -1,3 +1,9 @@
+# Dockerfile :
+# Ce fichier décrit comment construire l'image Docker de l'application.
+# Il définit l'environnement (Python), installe les dépendances,
+# copie le code source et lance le serveur Flask.
+# Il permet d'exécuter l'application dans un conteneur isolé.
+# =====================================================================
 # Image Python légère
 FROM python:3.11-slim
 

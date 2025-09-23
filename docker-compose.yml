@@ -1,3 +1,8 @@
+# docker-compose.yml :
+# Ce fichier permet de lancer et configurer facilement le conteneur Docker
+# Il définit le service, le port à exposer et les options de démarrage.
+# Il simplifie la gestion et l'orchestration de l'application.
+# ========================================================================
 version: "3.8"
 services:
   web:
